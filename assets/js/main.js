@@ -129,14 +129,15 @@
 
     var words = text.split(' ');
     var GRADIENT = { geonkuk: true, kim: true, kims: true };
+    var NICKNAME = { robert: true };
     words.forEach(function (word, i) {
       var key = word.toLowerCase().replace(/[^a-z]/g, '');
       var span = document.createElement('span');
       span.className = 'word';
-      span.style.animationDelay = (0.22 * i + 0.25) + 's';
-      if (GRADIENT[key]) {
+      span.style.animationDelay = (0.075 * i + 0.12) + 's';
+      if (GRADIENT[key] || NICKNAME[key]) {
         var inner = document.createElement('span');
-        inner.className = 'gradient';
+        inner.className = NICKNAME[key] ? 'nickname' : 'gradient';
         inner.textContent = word;
         span.appendChild(inner);
       } else {

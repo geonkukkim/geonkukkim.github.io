@@ -33,6 +33,7 @@
 				</a>
 				{% include nav.html %}
 				<div class="nav-actions">
+					<a class="nav-cta" href="#contact">Get in touch</a>
 					<button id="themeToggle" class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false"></button>
 					<button id="navToggle" class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false"></button>
 				</div>
@@ -43,11 +44,11 @@
 		<header id="top" class="hero">
 			<div class="container">
 				<div class="hero-text">
-					<div class="hero-eyebrow"><span class="dot"></span> <span class="company-link c-company-link">C Company</span> · Physical AI</div>
-					<h1 class="hero-title" id="heroTitle" data-text="Hi, I'm Geonkuk Kim!"></h1>
+					<div class="hero-eyebrow"><span class="dot"></span> <span class="company-link l-company-link">L Company</span> · {{ site.role }}</div>
+					<h1 class="hero-title" id="heroTitle" data-text="Hi, I'm Geonkuk (Robert) Kim!"></h1>
 					<p class="hero-sub">
-						Physical AI Engineer at <span class="company-link c-company-link">C Company</span>, building contact-rich robotics and VLA-based action planning for cosmetics manufacturing.
-						Previously at <a class="company-link wirobotics-link" href="https://rih.wirobotics.com/en" target="_blank" rel="noopener"><span class="wirobotics-wir">WIR</span><span class="wirobotics-obotics">obotics</span></a>, where I worked on contact-rich and long-horizon tasks for ALLEX.
+						{{ site.role }} at <span class="company-link l-company-link">L Company</span>, working on contact-rich manipulation and Vision-Language-Action models for real-world robot autonomy.
+						Previously at <a class="company-link cosmax-link" href="https://www.cosmax.com/en/" target="_blank" rel="noopener">COSMAX</a> and <a class="company-link wirobotics-link" href="https://rih.wirobotics.com/en" target="_blank" rel="noopener"><span class="wirobotics-wir">WIR</span><span class="wirobotics-obotics">obotics</span></a>, building humanoid and dual-arm systems for long-horizon tasks.
 					</p>
 					<div class="hero-cta">
 						<a class="btn btn-primary" href="{{ site.cv_file }}" target="_blank" rel="noopener">
@@ -57,6 +58,20 @@
 							Explore my work <span aria-hidden="true">→</span>
 						</a>
 					</div>
+					<dl class="hero-facts">
+						<div>
+							<dt>Research</dt>
+							<dd>M.S., Korea Univ. &amp; KIST</dd>
+						</div>
+						<div>
+							<dt>Published</dt>
+							<dd>IEEE ICIP 2025 · ICRA 2024</dd>
+						</div>
+						<div>
+							<dt>Fellowship</dt>
+							<dd>AWS–NVIDIA Physical AI</dd>
+						</div>
+					</dl>
 				</div>
 				<div class="hero-visual">
 					<div class="avatar-wrap">
@@ -146,6 +161,33 @@
 			</div>
 		</section>
 
+		<!-- Contact -->
+		<section id="contact" class="contact">
+			<div class="container">
+				<div class="contact-card reveal">
+					<div class="contact-copy">
+						<span class="section-eyebrow">Get in touch</span>
+						<h2>Let's build robots that work in the real world.</h2>
+						<p>
+							I'm always happy to talk about contact-rich manipulation, VLA models, research
+							collaborations, or Ph.D. opportunities. The fastest way to reach me is email.
+						</p>
+					</div>
+					<div class="contact-actions">
+						<a class="btn btn-primary" href="mailto:{{ site.email }}">
+							<i class="fa fa-envelope-o" aria-hidden="true"></i>&nbsp;{{ site.email }}
+						</a>
+						<a class="btn btn-ghost" href="{{ site.cv_file }}" target="_blank" rel="noopener">
+							<i class="fa fa-file-text-o" aria-hidden="true"></i>&nbsp;Download CV
+						</a>
+						<div class="contact-meta">
+							<i class="fa fa-map-marker" aria-hidden="true"></i>&nbsp;{{ site.location }}
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
 		<!-- Footer -->
 		<footer class="site-footer">
 			<div class="container">
@@ -166,6 +208,7 @@
 							<li><a href="#four">{{ site.nav4 }}</a></li>
 							<li><a href="#five">{{ site.nav5 }}</a></li>
 							<li><a href="#six">{{ site.nav6 }}</a></li>
+							<li><a href="#contact">Contact</a></li>
 						</ul>
 					</div>
 					<div class="footer-col">
@@ -180,7 +223,7 @@
 				</div>
 				<div class="footer-bottom">
 					<span>&copy; {{ site.year }} {{ site.name }}. All rights reserved.</span>
-					<span>Built with care · Navy &amp; White</span>
+					<span>{{ site.role }} · {{ site.location }}</span>
 				</div>
 			</div>
 		</footer>

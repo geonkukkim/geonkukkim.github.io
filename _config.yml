@@ -4,19 +4,19 @@
 # You can deploy it on GitHub Pages as-is.
 
 # Basic
-title: "Geonkuk Kim"
-name: "Geonkuk Kim"
-author: "Geonkuk Kim 📄"
-year: 2025
+title: "Geonkuk (Robert) Kim"
+name: "Geonkuk (Robert) Kim"
+author: "Geonkuk (Robert) Kim 📄"
+year: 2026
 lang: "en"
 url: "https://geonkukkim.github.io"
-description: "Geonkuk Kim is a Physical AI Engineer at C Company, developing contact-rich cosmetics manufacturing robots, humanoid and dual-arm control, contact-based robot hand control, and VLA-based action planning."
+description: "Geonkuk (Robert) Kim is a Physical AI Scientist at L Company, working on contact-rich robotic manipulation, humanoid and dual-arm control, and Vision-Language-Action models for real-world robot autonomy."
 image: "/assets/images/meta.png"
 
 # Short tagline shown under the name in the left sidebar.
 # Research interests: 3D/2D Egocentric Vision, Robotic Manipulation, MLLMs
 work: >
-  <span class="company-link c-company-link">C Company</span><br>Physical AI
+  <span class="company-link l-company-link">L Company</span><br>Physical AI
 
 # Profile assets
 # - Replace the image and CV in these paths with your own files.
@@ -31,6 +31,9 @@ nav4: "Publications"
 nav5: "Projects"
 nav6: "Awards"
 nav7: "Others"
+
+# Current role — shown in the hero eyebrow and the "Currently" badge.
+role: "Physical AI Scientist"
 
 # Social links (shown as icons in the left sidebar)
 # Use only what you want to show.
