@@ -129,7 +129,7 @@
 
     var words = text.split(' ');
     var GRADIENT = { geonkuk: true, kim: true, kims: true };
-    var NICKNAME = { robert: true };
+    var NICKNAME = { nathan: true };
     words.forEach(function (word, i) {
       var key = word.toLowerCase().replace(/[^a-z]/g, '');
       var span = document.createElement('span');

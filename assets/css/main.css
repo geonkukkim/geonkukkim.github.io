@@ -413,7 +413,7 @@ body.theme-dark .hero::before {
   background-size: 200% 100%;
   animation: shimmer 6s linear infinite;
 }
-/* "(Robert)" — the English nickname, deliberately quieter than the legal name */
+/* "(Nathan)" — the English nickname, deliberately quieter than the legal name */
 .hero-title .word .nickname {
   display: inline-block;
   color: var(--muted);
